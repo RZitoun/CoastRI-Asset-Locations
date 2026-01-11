@@ -1,0 +1,1 @@
+# CoastRI-Asset-Locations
